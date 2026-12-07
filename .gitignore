@@ -1,0 +1,27 @@
+# Runtime archives and generated test transcripts
+.dsh/
+test-output-*/
+
+# Dependencies, package outputs, and diagnostics
+node_modules/
+*.tgz
+coverage/
+*.log
+
+# Local credentials and environment overrides
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.git-credentials
+credentials.json
+secrets.json
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+{"meta":{"title":"Turn limit recovery","description":"Save task checkpoints and visible transcripts. Replace completed history at a safe step; an exact turn-limit error can queue one successor session. Does not change the provider's hard limit or use an auxiliary LLM."}}

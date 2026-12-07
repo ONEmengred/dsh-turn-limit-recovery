@@ -1,0 +1,7 @@
+- insert:
+    - id: turn-limit-recovery
+      name: '@local/dsh-turn-limit-recovery'
+      config:
+        thresholdAssistantMessages: 80
+        enabled: true
+        directory: .dsh/turn-limit-recovery

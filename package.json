@@ -1,0 +1,12 @@
+{
+  "name": "@local/dsh-turn-limit-recovery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "dsh": "0.2.2-rc.5" },
+  "description": "Checkpoint completed task history and recover from an exact session turn-limit error.",
+  "exports": { ".": "./index.js", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["index.js", "core.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "test/*.test.js"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
